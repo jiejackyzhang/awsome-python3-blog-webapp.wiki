@@ -1,4 +1,3 @@
-## Web App框架
 采用基于asyncio的aiohttp，这是基于协程的异步模型。
 ```python
 async def init(loop):
