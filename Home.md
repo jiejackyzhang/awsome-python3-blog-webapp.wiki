@@ -1,4 +1,4 @@
-# Python Web App
+# Awesome-Python3-Blog-Webapp
 
 ## 开发环境
 1. Python 3.5.x
