@@ -22,6 +22,3 @@ loop = asyncio.get_event_loop()
 loop.run_until_complete(init(loop))
 loop.run_forever()
 ```
-
-## Object-relational mapping (ORM)
-用一个**类**来对应数据库中的一个表，一个**实例对象**来对应关系表中的一行。
